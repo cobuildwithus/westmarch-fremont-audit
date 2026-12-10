@@ -1,0 +1,12 @@
+{
+  "slug": "fremont-audit",
+  "nodeId": "fremont-audit",
+  "title": "Fremont spending audit",
+  "shortLabel": "Fremont audit",
+  "question": "Where does Fremont's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-fremont-audit",
+  "benchmarkToolsSha": null
+}
